@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #461f1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 400px;
+    background: rgb(221, 172, 172);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin: 0 0 10px;
+    font-weight: 700;
+}
+
+p {
+    margin-top: 0;
+    font-size: 13px;
+    color: #777;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #dcdafe;
+    border-radius: 10px;
+    outline: none;
+}
+
+.input-area button {
+    width: 40px;
+    border: none;
+    background: #352f8e;
+    color: white;
+    font-size: 22px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f0f0f0;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul li input {
+    margin-right: 10px;
+}
+
+ul li .delete {
+    cursor: pointer;
+    color: rgb(100, 100, 100);
+    font-size: 20px;
+}
